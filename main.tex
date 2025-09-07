@@ -1,0 +1,28 @@
+\documentclass[12pt,a4paper]{article}
+%\documentclass[12pt, a4paper, alf, abnt-emphasize=bf, abnt-etal-text=it, abnt-etal-list=0, abnt-last-names=abnt, abnt-full-initials=yes]{article}
+
+
+
+\input{structure/report}
+
+\begin{document}
+
+\pagestyle{fancy}\setlength{\headheight}{15.13202pt} \fancyfoot{}
+\capa \contracapa \input{text/termo} 
+%\input{text/dedicatoria} \input{text/agradecimentos} \input{text/frase} \input{resumo} \input{abstract} \input{text/lista de figuras} \input{text/lista de tabelas} \input{text/lista de siglas} % \input{text/lista de siglas}
+    
+\sumario \input{text/write} %\input{text/cronograma}
+
+
+% Referências automáticas com BibTeX
+\renewcommand{\refname}{}
+\section*{REFERÊNCIAS} 
+\addcontentsline{toc}{section}{REFERÊNCIAS}
+\vspace{-5ex}
+% Força os nomes dos autores na bibliografia em caixa alta
+\bibliographystyle{abntex2-alf}
+\bibliography{text/referencias} 
+
+
+
+\end{document}

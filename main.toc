@@ -1,0 +1,24 @@
+\vspace {-2.9cm} ~ \par \par \vspace {2cm} \par \hfill \textbf {Páginas}\par 
+\babel@toc {brazil}{}\relax 
+\contentsline {section}{\numberline {1}INTRODUÇÃO}{4}{section.1}%
+\contentsline {section}{\numberline {2}REVISÃO DE LITERATURA}{6}{section.2}%
+\contentsline {section}{\numberline {3}Fundamentos da flotação por espuma}{6}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Flotação por gás Dissolvido}{9}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Unidades Compactas de Flotação (CFU)}{11}{subsection.3.2}%
+\contentsline {subsubsection}{\numberline {3.2.1}Estado da Arte em Estudos de CFUs}{13}{subsubsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.3}Modelos de Flotação}{16}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Modelos Euler-Euler}{18}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Modelos Euler-Lagrange}{19}{subsection.3.5}%
+\contentsline {subsection}{\numberline {3.6}Modelos de Balanço Populacional}{23}{subsection.3.6}%
+\contentsline {subsubsection}{\numberline {3.6.1}Fenômenos de Quebra e Agregação de bolhas}{24}{subsubsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.7}Estimação de Parâmetros}{25}{subsection.3.7}%
+\contentsline {subsubsection}{\numberline {3.7.1}Estimação de parâmetros pelo método de Gauss-Newton (GN)}{25}{subsubsection.3.7.1}%
+\contentsline {subsubsection}{\numberline {3.7.2}Estimação de parâmetros pelo método de Enxame de Partículas (PSO)}{28}{subsubsection.3.7.2}%
+\contentsline {subsection}{\numberline {3.8}Métodos de Monitoramento da Concentração de Sólidos em Sistemas Dispersos}{29}{subsection.3.8}%
+\contentsline {subsubsection}{\numberline {3.8.1}Técnicas Ópticas e de Radiação}{33}{subsubsection.3.8.1}%
+\contentsline {subsubsection}{\numberline {3.8.2}Medição por Capacitância}{35}{subsubsection.3.8.2}%
+\contentsline {subsubsection}{\numberline {3.8.3}Medição por Condutância}{36}{subsubsection.3.8.3}%
+\contentsline {subsubsection}{\numberline {3.8.4}Métodos de análise de turbidez}{39}{subsubsection.3.8.4}%
+\contentsline {subsubsection}{\numberline {3.8.5}Esimativa de concentração de óleo a partir da análise de turbidez}{41}{subsubsection.3.8.5}%
+\contentsline {section}{\numberline {4}CONSIDERAÇÕES FINAIS}{42}{section.4}%
+\contentsline {section}{REFERÊNCIAS}{43}{section.4}%

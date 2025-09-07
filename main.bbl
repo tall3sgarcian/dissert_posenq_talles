@@ -1,0 +1,558 @@
+\providecommand{\abntreprintinfo}[1]{%
+ \citeonline{#1}}
+\setlength{\labelsep}{0pt}\begin{thebibliography}{}
+\providecommand{\abntrefinfo}[3]{}
+\providecommand{\abntbstabout}[1]{}
+\abntbstabout{v-1.9.7 }
+
+\bibitem[{Amakiri} \textit{et al.} 2022]{amakiri2022}
+\abntrefinfo{{Amakiri} \textit{et al.}}{{Amakiri} \textit{et al.}}{2022}
+{{Amakiri}, K.~T.; {Canon}, A.~R.; {Molinari}, M.; {Angelis-Dimakis}, A. Review
+  of oilfield produced water treatment technologies.
+\textbf{Chemosphere}, v.~298, n.~4, p. 134064, 2022.}
+
+\bibitem[{Arnold} e {Stewart} 2008]{arnold2008}
+\abntrefinfo{{Arnold} e {Stewart}}{{Arnold}; {Stewart}}{2008}
+{{Arnold}, K.; {Stewart}, M. \textbf{Surface Production Operations: Design of
+  Oil Handling Systems and Facilities}. 3th edition. ed. [S.l.]: Elsevier,
+  2008. v.~1. 752~p.}
+
+\bibitem[{Bennett} \textit{et al.} 2002]{bennet2002}
+\abntrefinfo{{Bennett} \textit{et al.}}{{Bennett} \textit{et al.}}{2002}
+{{Bennett}, M.~A.; {West}, R.~M.; {Luke}, S.~P.; {Williams}, R.~A. The
+  investigation of bubble column and foam processes using electrical
+  capacitance tomography.
+\textbf{Minerals Engineering}, v.~15, n.~4, p. 225–234, 2002.
+\href{https://doi.org/10.1016/S0892-6875(02)00005-5}{https://doi.org/10.1016/S0892-6875(02)00005-5}.}
+
+\bibitem[{Bhatnagar}, {Sverdrup} e {Nakagawa} 2014]{bhatnagar2014}
+\abntrefinfo{{Bhatnagar}, {Sverdrup} e {Nakagawa}}{{Bhatnagar}; {Sverdrup};
+  {Nakagawa}}{2014}
+{{Bhatnagar}, M.; {Sverdrup}, C.; {Nakagawa}, H. Advances in compact flotation
+  units (cfus) for produced water treatment.
+\textbf{Offshore Technology Conference-Asia}, n. OTC-24679-MS, 2014.}
+
+\bibitem[{Bhattacharyya}, {Khalil} e {BrooksRichardson}
+  1996]{bhattacharyya1996}
+\abntrefinfo{{Bhattacharyya}, {Khalil} e {BrooksRichardson}}{{Bhattacharyya};
+  {Khalil}; {BrooksRichardson}}{1996}
+{{Bhattacharyya}, B.~B.; {Khalil}, T.~M.; {BrooksRichardson}, G.~D.
+  Gauss-newton estimation of parameters for a spatial autoregression model.
+\textbf{Statistics and Probability Letters}, v.~28, p. 173--179, 1996.}
+
+\bibitem[{Bilotta} e {Brazier} 2008]{billota2008}
+\abntrefinfo{{Bilotta} e {Brazier}}{{Bilotta}; {Brazier}}{2008}
+{{Bilotta}, G.~S.; {Brazier}, R.~E. Understanding the influence of suspended
+  solids on water quality and aquatic biota.
+\textbf{Water Research}, v.~42, n.~12, p. 2849--2861, 2008.
+\href{https://doi.org/10.1016/j.watres.2008.03.018}{https://doi.org/10.1016/j.watres.2008.03.018}.}
+
+\bibitem[{Bruggeman} 1935]{bruggeman1935}
+\abntrefinfo{{Bruggeman}}{{Bruggeman}}{1935}
+{{Bruggeman}, D. A.~G. Berechung verschiedener physikalischer konstanten von
+  heterogenen substanzen.
+\textbf{Annals of Physics}, v.~24, n.~5, p. 636--664, 1935.}
+
+\bibitem[{Cai} \textit{et al.} 2017]{cai2017a}
+\abntrefinfo{{Cai} \textit{et al.}}{{Cai} \textit{et al.}}{2017a}
+{{Cai}, X.; {Chen}, J.; {Liu}, M.; {Ji}, M.; {Ding}, G.; {Zhang}, L. Cfd
+  simulation of oil-water separation characteristics in a compact flotation
+  unit by population balance modeling.
+\textbf{Journal of Dispersion Science and Technology}, v.~38, n.~10, p.
+  1435--1447, 2017.}
+
+\bibitem[{Cai} \textit{et al.} 2017]{cai2017}
+\abntrefinfo{{Cai} \textit{et al.}}{{Cai} \textit{et al.}}{2017b}
+{{Cai}, X.; {Chen}, J.; {Liu}, M.; {Ji}, Y.; {An}, S. Numerical studies on
+  dynamic characteristics of oil-water separation in loop flotation column
+  using a population balance model.
+\textbf{Separation and Purification Technology}, v.~176, p. 134--144, 2017.}
+
+\bibitem[{Cai} \textit{et al.} 2025]{cai2025}
+\abntrefinfo{{Cai} \textit{et al.}}{{Cai} \textit{et al.}}{2025}
+{{Cai}, X.; {Guo}, Y.; {Guan}, S.; {Wang}, D.; {Han}, H.; {Ji}, Y. The
+  separation characteristics of o/w emulsions in compact flotation unit
+  enhanced by electrical flotation technology.
+\textbf{Chemical Engineering and Processing - Process Intensification}, v.~209,
+  p. 110195, 2025.}
+
+\bibitem[{Chakraborty}, {Guha} e {Banerjee} 2009]{chakraborty2009}
+\abntrefinfo{{Chakraborty}, {Guha} e {Banerjee}}{{Chakraborty}; {Guha};
+  {Banerjee}}{2009}
+{{Chakraborty}, D.; {Guha}, M.; {Banerjee}, P.~K. Cfd simulation on influence
+  of superficial gas velocity, column size, sparger arrangement, and taper
+  angle on hydrodynamics of the column flotation cell.
+\textbf{Chemical Engineering Communications}, v.~1160, p. 1102--1116, 2009.}
+
+\bibitem[{Chianese} e {Kramer} 2012]{chianese2012}
+\abntrefinfo{{Chianese} e {Kramer}}{{Chianese}; {Kramer}}{2012}
+{{Chianese}, A.; {Kramer}, Herman. \textbf{Industrial Crystallization Process
+  Monitoring and Control}. [S.l.: s.n.], 2012. 252~p.
+  \href{https://doi.org/10.1002/9783527645206}{https://doi.org/10.1002/9783527645206}.}
+
+\bibitem[CONAMA 2007]{conama393}
+\abntrefinfo{CONAMA}{CONAMA}{2007}
+{CONAMA, BRASIL. Conselho~Nacional do Meio~Ambiente. \textbf{Resolução CONAMA
+  nº 393, de 8 de agosto de 2007}. 2007. Dispõe sobre o descarte de água
+  produzida em plataformas marítimas de petróleo e gás natural. Diário
+  Oficial da União: seção 1, Brasília, DF, n. 153, p. 100-102, 9 ago. 2007.
+Disponível em:
+  \url{https://www.icmbio.gov.br/portal/images/stories/o-que-fazemos/Resolucao_393_2007.pdf}.
+  Acesso em: 29 ago. 2025.}
+
+\bibitem[{Cui} \textit{et al.} 2021]{cui2021}
+\abntrefinfo{{Cui} \textit{et al.}}{{Cui} \textit{et al.}}{2021}
+{{Cui}, J.; {Xie}, A.; {Yan}, A.; {Yan}, Y.; {Wang}, L.; {Zhang}, H.; {Liu}, Q.
+  Fabrication of crosslinking modified pvdf/go membrane with acid, alkali and
+  salt resistance for efficient oil-water emulsion separation.
+\textbf{Separation and Purification Technology}, v.~265, p. 118528, 2021.}
+
+\bibitem[{Das} e {Jaschke} 2019]{das2019}
+\abntrefinfo{{Das} e {Jaschke}}{{Das}; {Jaschke}}{2019}
+{{Das}, T.; {Jaschke}, J. Simplified first-principles model of a compact
+  flotation unit for use in optimization and control.
+\textbf{Ind. Eng. Chem. Res}, v.~58, p. 1273--1285, 2019.}
+
+\bibitem[{Davies-Colley} e {Smith} 2001]{colley2001}
+\abntrefinfo{{Davies-Colley} e {Smith}}{{Davies-Colley}; {Smith}}{2001}
+{{Davies-Colley}, R.~J.; {Smith}, D.~G. Turbidity, suspended sediment, and
+  water clarity: a review.
+\textbf{Journal of the American Water Resources Association}, v.~37, n.~5, p.
+  1085--1419, 2001.
+\href{https://doi.org/10.1111/j.1752-1688.2001.tb03624.x}{https://doi.org/10.1111/j.1752-1688.2001.tb03624.x}.}
+
+\bibitem[{Davies-Colley}, {Vant} e {Smith} 1993]{colley1993}
+\abntrefinfo{{Davies-Colley}, {Vant} e {Smith}}{{Davies-Colley}; {Vant};
+  {Smith}}{1993}
+{{Davies-Colley}, R.~J.; {Vant}, W.~N.; {Smith}, D.~G. Colour and clarity of
+  natural waters: Science and management of optical water quality.
+\textbf{Ellis Horwood}, 1993.}
+
+\bibitem[{Ding} \textit{et al.} 2023]{ding2023}
+\abntrefinfo{{Ding} \textit{et al.}}{{Ding} \textit{et al.}}{2023a}
+{{Ding}, G.; {Chen}, J.; {Cai}, X.; {Ji}, Y. The structure design and offshore
+  oilfield experiment study of industrial compact flotation unit.
+\textbf{Ocean Engineering}, v.~281, p. 114941, 2023.}
+
+\bibitem[{Ding} \textit{et al.} 2023]{ding2023a}
+\abntrefinfo{{Ding} \textit{et al.}}{{Ding} \textit{et al.}}{2023b}
+{{Ding}, G.; {Chen}, J.; {Kong}, X.; {Cai}, X.; {Ji}, Y.; {He}, Q.; {Wang}, G.
+  Structure design and industrial experiment of compact flotation unit for
+  refinery wastewater treatment.
+\textbf{Chemical Engineering Research and Design}, v.~194, p. 842--853, 2023.}
+
+\bibitem[{Ding} \textit{et al.} 2025]{ding2025}
+\abntrefinfo{{Ding} \textit{et al.}}{{Ding} \textit{et al.}}{2025}
+{{Ding}, G.; {Chen}, J.; {Zhang}, Y.; {Feng}, Z.; {Li}, Z. Investigation on the
+  gas dissolving and microbubble generation characteristics of a jet conical
+  air saturator for use in compact flotation unit.
+\textbf{Chemical Engineering Research and Design}, v.~217, p. 514--525, 2025.}
+
+\bibitem[{Edzwald} e {Haarhoff} 2012]{edzwald2012}
+\abntrefinfo{{Edzwald} e {Haarhoff}}{{Edzwald}; {Haarhoff}}{2012}
+{{Edzwald}, J.~K.; {Haarhoff}, J. \textbf{Dissolved air flotation for water
+  clarification}. [S.l.]: Denver, CO: American Water Works Association; New
+  York: McGraw Hill, 2012. 380~p.}
+
+\bibitem[{Eftekhardadkhah} \textit{et al.} 2015]{eftekhardadkhah2015}
+\abntrefinfo{{Eftekhardadkhah} \textit{et al.}}{{Eftekhardadkhah} \textit{et
+  al.}}{2015}
+{{Eftekhardadkhah}, M.; {Aanesen}, S.~V.; {Rabe}, R.; {Øye}, G. Oil removal
+  from produced water during laboratory- and pilot-scale gas flotation: The
+  influence of interfacial adsorption and induction times.
+\textbf{Energy Fuels}, v.~29, n.~11, p. 7734--7740, 2015.}
+
+\bibitem[{Eskin} \textit{et al.} 2015]{eskin2015}
+\abntrefinfo{{Eskin} \textit{et al.}}{{Eskin} \textit{et al.}}{2015}
+{{Eskin}, A.; {Zakharov}, G.; {Tkach}, N.; {Tsygankova}. Intensification
+  dissolved air flotation treatment of oil-containing wastewater.
+\textbf{Ind. Eng. Chem. Res}, v.~9, n.~5, 2015.}
+
+\bibitem[{Farzanegan} \textit{et al.} 2017]{farzanegan2017}
+\abntrefinfo{{Farzanegan} \textit{et al.}}{{Farzanegan} \textit{et al.}}{2017}
+{{Farzanegan}, A.; {Khorasanizadeh}, N.; {Sheikhzadeh}, G. H.~A.;
+  {Khorasanizadeh}, H. Laboratory and cfd investigations of the two-phase flow
+  behavior in flotation columns equipped with vertical baffle.
+\textbf{International Journal of Mineral Processing}, v.~166, p. 79--88, 2017.}
+
+\bibitem[{Favero}, {Silva} e {Lage} 2015]{favero2015}
+\abntrefinfo{{Favero}, {Silva} e {Lage}}{{Favero}; {Silva}; {Lage}}{2015}
+{{Favero}, J.~L.; {Silva}, L.; {Lage}, P. Modeling and simulation of mixing in
+  water-in-oil emulsion flow through a valve-like element using a population
+  balance model.
+\textbf{Computers and Chemical Engineering}, v.~75, p. 155--170, 2015.}
+
+\bibitem[{Fonseca} \textit{et al.} 2017]{fonseca2017}
+\abntrefinfo{{Fonseca} \textit{et al.}}{{Fonseca} \textit{et al.}}{2017}
+{{Fonseca}, R.~R.; {Thompson}, J. J.~P.; {Franco}, I.~C.; {Silva}, F.~V.
+  Automation and control of a dissolved air flotation pilot plant.
+\textbf{IFAC-PapersOnLine}, v.~50, n.~1, p. 3911--3916, 2017.
+\href{https://doi.org/10.1016/j.ifacol.2017.08.364}{https://doi.org/10.1016/j.ifacol.2017.08.364}.}
+
+\bibitem[{Foster}, {Millington} e {Grew} 1992]{foster1992}
+\abntrefinfo{{Foster}, {Millington} e {Grew}}{{Foster}; {Millington};
+  {Grew}}{1992}
+{{Foster}, I. D.~L.; {Millington}, L.; {Grew}, R.~G. The impact of particle
+  size controls on stream turbidity measurement; some implications for
+  suspended sediment yield estimation.
+\textbf{Erosion and Sediment Transport Monitoring Programmes in River Basins},
+  v.~210, p. 51--62, 1992.}
+
+\bibitem[{Fuller} 1976]{fuller1976}
+\abntrefinfo{{Fuller}}{{Fuller}}{1976}
+{{Fuller}, W.~A. \textbf{Introduction to Statistical Time Series}. Second
+  edition. [S.l.]: Wiley Series in Probability and Statistics, 1976. 689~p.}
+
+\bibitem[{Gippel} 1995]{gippel1995}
+\abntrefinfo{{Gippel}}{{Gippel}}{1995}
+{{Gippel}, C.~J. Potential of turbidity monitoring for measuring the transport
+  of suspended solids in streams.
+\textbf{Hydrological Processes}, v.~9, n.~1, p. 83--97, 1995.
+\href{ https://doi.org/10.1002/hyp.3360090108}{
+  https://doi.org/10.1002/hyp.3360090108}.}
+
+\bibitem[{Gomez}, {Cortés-López } e {Finch} 2003]{gomez2003}
+\abntrefinfo{{Gomez}, {Cortés-López } e {Finch}}{{Gomez}; {Cortés-López };
+  {Finch}}{2003}
+{{Gomez}, C.; {Cortés-López }, F.; {Finch}, J.~A. Industrial testing of a gas
+  holdup sensor for flotation systems.
+\textbf{Minerals Engineering}, v.~16, n.~6, p. 493--501, 2003.
+\href{https://doi.org/10.1016/S0892-6875(03)00083-9}{https://doi.org/10.1016/S0892-6875(03)00083-9}.}
+
+\bibitem[{Harjanto} \textit{et al.} 2021]{harjanto2021}
+\abntrefinfo{{Harjanto} \textit{et al.}}{{Harjanto} \textit{et al.}}{2021}
+{{Harjanto}, S.; {Haryono}, D.; {Nugraha}, H.; {Saputra}, G.; {Baidillah},
+  M.~R.; {Huda}, M.~A.; {Taruno}, W.~P. Gas holdup and bubble flow transition
+  characteristics in column flotation process determined by capacitive signals
+  measurement.
+\textbf{Brazilian Journal of Chemical Engineering}, v.~38, n.~5, 2021.
+\href{https://doi.org/10.1007/s43153-021-00104-7}{https://doi.org/10.1007/s43153-021-00104-7}.}
+
+\bibitem[{Hassanzadeh} \textit{et al.} 2018]{hassanzade2018}
+\abntrefinfo{{Hassanzadeh} \textit{et al.}}{{Hassanzadeh} \textit{et
+  al.}}{2018}
+{{Hassanzadeh}, A.; {Firouzi}, M.; {Albijanic}, B.; {Celik}, M.~S.; {An}, S. A
+  review on determination of particle–bubble encounter using analytical,
+  experimental and numerical methods.
+\textbf{Minerals Engineering}, v.~122, p. 296--311, 2018.}
+
+\bibitem[{Jafari} \textit{et al.} 2023]{jafari2023}
+\abntrefinfo{{Jafari} \textit{et al.}}{{Jafari} \textit{et al.}}{2023}
+{{Jafari}, E.; {Malayeri}, M.~R.; {Brückner}, H; {Krebs}, P. Impact of
+  operating parameters of electrocoagulation-flotation on the removal of
+  turbidity from synthetic wastewater using aluminium electrodes.
+\textbf{Minerals Engineering}, v.~193, p. 108007, 2023.
+\href{https://doi.org/10.1016/j.mineng.2023.108007}{https://doi.org/10.1016/j.mineng.2023.108007}.}
+
+\bibitem[{Juntunen} \textit{et al.} 2013]{juntenen2013}
+\abntrefinfo{{Juntunen} \textit{et al.}}{{Juntunen} \textit{et al.}}{2013}
+{{Juntunen}, P.; {Liukkonen}, M.; {Lehtola}, M.~J.; {Hiltunen}, Y. Dynamic soft
+  sensors for detecting factors affecting turbidity in drinking water.
+\textbf{Journal of Hydroinformatics}, v.~15, n.~2, p. 416--–426, 2013.
+\href{https://doi.org/10.2166/hydro.2012.052}{https://doi.org/10.2166/hydro.2012.052}.}
+
+\bibitem[{Kee} \textit{et al.} 2021]{kee2021}
+\abntrefinfo{{Kee} \textit{et al.}}{{Kee} \textit{et al.}}{2021}
+{{Kee}, P.~E.; {Cheah}, L.~S.; {Wan}, P.~K.; {Show}, P.~L.; {Lan}, J. C-W.;
+  {Chow}, Y.~H.; {Ng}, H.~S. Primary capture of bacillus subtilis xylanase from
+  crude feedstock using alcohol/salt liquid biphasic flotation.
+\textbf{Biochemical Engineering Journal}, v.~165, p. 107835, 2021.}
+
+\bibitem[{Kennedy} e {Eberhart} 1995]{kennedy1995}
+\abntrefinfo{{Kennedy} e {Eberhart}}{{Kennedy}; {Eberhart}}{1995}
+{{Kennedy}, J.; {Eberhart}, R. Particle swarm optimization.
+\textbf{In: Proceedings of the IEEE International Conference on Neural
+  Networks, Perth, Australia}, v.~4, p. 1942--1948, 1995.}
+
+\bibitem[{Khoo} \textit{et al.} 2022]{khoo2022}
+\abntrefinfo{{Khoo} \textit{et al.}}{{Khoo} \textit{et al.}}{2022}
+{{Khoo}, K.~S.; {Ooi}, C.~W.; {Chew}, K.~W.; {Chia}, S.~R.; {Foo}, S.~C.; {Ng},
+  H.~S.; {Show}, P.~L. Numerical studies on dynamic characteristics of
+  oil-water separation in loop flotation column using a population balance
+  model.
+\textbf{Journal of Chromatography A}, v.~1668, p. 462915, 2022.}
+
+\bibitem[{Kirk}, {Vant} e {Smith} 1994]{kirk1994}
+\abntrefinfo{{Kirk}, {Vant} e {Smith}}{{Kirk}; {Vant}; {Smith}}{1994}
+{{Kirk}, J. T.~O.; {Vant}, W.~N.; {Smith}, D.~G. Light and photosynthesis in
+  aquatic ecosystems.
+\textbf{Cambridge University Press}, 1994.
+\href{https://doi.org/10.1017/CBO9780511623370}{https://doi.org/10.1017/CBO9780511623370}.}
+
+\bibitem[{Kitchener}, {Wainwright} e {Parsons} 2017]{kit2017}
+\abntrefinfo{{Kitchener}, {Wainwright} e {Parsons}}{{Kitchener}; {Wainwright};
+  {Parsons}}{2017}
+{{Kitchener}, B. G.~.B; {Wainwright}, J.; {Parsons}, A.~J. A review of the
+  principles of turbidity measurement.
+\textbf{Progress in Physical Geography}, v.~41, n.~5, p. 525--700, 2017.
+\href{https://doi-org.ez46.periodicos.capes.gov.br/10.1177/0309133317726540}{https://doi-org.ez46.periodicos.capes.gov.br/10.1177/0309133317726540}.}
+
+\bibitem[{Krofta} e {Wang} 2000]{krofta2000}
+\abntrefinfo{{Krofta} e {Wang}}{{Krofta}; {Wang}}{2000}
+{{Krofta}, M.; {Wang}, L.~K. \textbf{Flotation engineering}. First edition.
+  [S.l.]: Lenox Institute of Water Technology, Lenox, MA, Technical Manaual No,
+  2000. Lenox/01–05–2000/368. 255~p.}
+
+\bibitem[{Lepage} \textit{et al.} 2020]{lepage2020}
+\abntrefinfo{{Lepage} \textit{et al.}}{{Lepage} \textit{et al.}}{2020}
+{{Lepage}, M.~R.; {Visconti}, L.; {Liboiron-Ladouceur}, O.; {Waters}, K.~E.
+  Vertical water content profiles of two-phase flotation froths measured
+  through conductivity.
+\textbf{Minerals Engineering}, v.~154, p. 106399, 2020.
+\href{https://doi.org/10.1016/j.mineng.2020.106399}{https://doi.org/10.1016/j.mineng.2020.106399}.}
+
+\bibitem[{Liao}, {Upadhyay} e {Schlegelg} 2020]{liao2020}
+\abntrefinfo{{Liao}, {Upadhyay} e {Schlegelg}}{{Liao}; {Upadhyay};
+  {Schlegelg}}{2020}
+{{Liao}, Y.; {Upadhyay}, K.; {Schlegelg}, F. Eulerian-eulerian two-fluid model
+  for laminar bubbly pipe flows: Validation of the baseline model.
+\textbf{Computers and Fluids}, v.~202, p. 104496, 2020.}
+
+\bibitem[{Liu} \textit{et al.} 2021]{liu2021}
+\abntrefinfo{{Liu} \textit{et al.}}{{Liu} \textit{et al.}}{2021}
+{{Liu}, Y.; {Lu}, H.; {Li}, Y.; {Xu}, H.; {Pan}, Z.; {Dai}, P.; {Wang}, H.;
+  {Yang}, Q. A review of treatment technologies for produced water in offshore
+  oil and gas fields.
+\textbf{Science of The Total Environment}, v.~775, p. 145485, 2021.}
+
+\bibitem[{Ma} \textit{et al.} 2022]{Ma2022}
+\abntrefinfo{{Ma} \textit{et al.}}{{Ma} \textit{et al.}}{2022}
+{{Ma}, F-X.; {Hao}, B.; {Xi}, X-Y.; {Wang}, R.; {Ma}, P-C. Aggregation-induced
+  demulsification technology for the separation of highly emulsified oily
+  wastewater produced in the petrochemical industry.
+\textbf{Journal of Cleaner Production}, v.~374, p. 134017, 2022.}
+
+\bibitem[{Maelum} e {Rabe} 2015]{maelum2015}
+\abntrefinfo{{Maelum} e {Rabe}}{{Maelum}; {Rabe}}{2015}
+{{Maelum}, M.; {Rabe}, K. Improving oil separation from produced water using
+  new compact flotation unit design.
+\textbf{SPE Production and Operations Symposium}, 2015.}
+
+\bibitem[{Maldonado} \textit{et al.} 2017]{maldonado2017}
+\abntrefinfo{{Maldonado} \textit{et al.}}{{Maldonado} \textit{et al.}}{2017}
+{{Maldonado}, M.; {Pinto}, A.; {Gomez}, C.~O.; {Becerra-Yoma}, N. Electrode
+  arrangements for continuous measurement of dispersion conductivity in lab
+  flotation cells.
+\textbf{Minerals Engineering}, v.~111, p.~1--4, 2017.
+\href{https://doi.org/10.1016/j.mineng.2017.05.004}{https://doi.org/10.1016/j.mineng.2017.05.004}.}
+
+\bibitem[{Mavros} e {Matis} 1992]{mavros1992}
+\abntrefinfo{{Mavros} e {Matis}}{{Mavros}; {Matis}}{1992}
+{{Mavros}, P.; {Matis}, K.~A. Innovations in flotation technology.
+\textbf{Series E: Applied Sciences}, v.~208, n. First edition, 1992.}
+
+\bibitem[Maxwell 1873]{maxwell1873}
+\abntrefinfo{Maxwell}{MAXWELL}{1873}
+{MAXWELL, James~Clerk. \textbf{A Treatise on Electricity and Magnetism}.
+  Oxford: Clarendon Press, 1873.}
+
+\bibitem[{Moosai} e {Dawe} 2003]{moosai2003}
+\abntrefinfo{{Moosai} e {Dawe}}{{Moosai}; {Dawe}}{2003}
+{{Moosai}, R.; {Dawe}, R. Gas attachment of oil droplets for gas flotation for
+  oily wastewater cleanup.
+\textbf{Separation and Purification Technology}, v.~33, n.~3, p. 303--314,
+  2003.}
+
+\bibitem[{Mowla} \textit{et al.} 2020]{mowla2020}
+\abntrefinfo{{Mowla} \textit{et al.}}{{Mowla} \textit{et al.}}{2020}
+{{Mowla}, A.; {Agnaou}, M.; {Treeratanaphitak}, T.; {Budman}, H.~M.;
+  {Abukhdeir}, N.~M.; {Ioannidis}, M.~A. On the prediction of gas hold-up in
+  two-phase flow systems using an euler–euler model.
+\textbf{AIChE}, v.~66, n.~6, 2020.}
+
+\bibitem[{Nugraha} \textit{et al.} 2020]{nugraha2020}
+\abntrefinfo{{Nugraha} \textit{et al.}}{{Nugraha} \textit{et al.}}{2020}
+{{Nugraha}, N.; {Pinto}, A.; {Fitriani}, A.~N.; {Haryono}, D.; {Huda}, M.~A.;
+  {Taruno}, W.~P.; {Harjanto}, S. Signal characterization of frother dosage
+  effect in two- phase column flotation process using capacitive measurement
+  method.
+\textbf{AIP Conference Proceedings}, v.~2232, n.~1, p. 050007, 2020.
+\href{https://doi.org/10.1063/5.0001979}{https://doi.org/10.1063/5.0001979}.}
+
+\bibitem[{Oestreich}, {Tolley} e {Rice} 1995]{oestreich1995}
+\abntrefinfo{{Oestreich}, {Tolley} e {Rice}}{{Oestreich}; {Tolley};
+  {Rice}}{1995}
+{{Oestreich}, J.~M.; {Tolley}, W.~K.; {Rice}, D.~A. The development of a color
+  sensor system to measure mineral compositions.
+\textbf{Minerals Engineering}, v.~8, n.~1--2, p. 31--39, 1995.
+\href{https://doi.org/10.1016/0892-6875(94)00100-Q}{https://doi.org/10.1016/0892-6875(94)00100-Q}.}
+
+\bibitem[{Oliveira}, {Gonzalez} e {Oliveira} 1999]{oliveira1999}
+\abntrefinfo{{Oliveira}, {Gonzalez} e {Oliveira}}{{Oliveira}; {Gonzalez};
+  {Oliveira}}{1999}
+{{Oliveira}, R. C.~G.; {Gonzalez}, G.; {Oliveira}, J.~S. Interfacial studies on
+  dissolved gas flotation of oil droplets for water purification.
+\textbf{Colloids and Surfaces A: Physicochemical and Engineering Aspects},
+  v.~154, n.~1--2, p. 127--135, 1999.
+\href{https://doi.org/10.1016/S0927-7757(98)00890-5}{https://doi.org/10.1016/S0927-7757(98)00890-5}.}
+
+\bibitem[{Oshinowo}, {Quintero} e {Vilagines} 2016]{oshinowo2016}
+\abntrefinfo{{Oshinowo}, {Quintero} e {Vilagines}}{{Oshinowo}; {Quintero};
+  {Vilagines}}{2016}
+{{Oshinowo}, L.~M.; {Quintero}, C.~G.; {Vilagines}, R.~D. Cfd and population
+  balance modeling of crude oil emulsions in batch gravity
+  separation—comparison to ultrasound experiments.
+\textbf{Dispersion Sci. Technol.}, v.~37, p. 665--675, 2016.}
+
+\bibitem[{Ota}, {Sato} e {Nakagawa} 2019]{ota2019}
+\abntrefinfo{{Ota}, {Sato} e {Nakagawa}}{{Ota}; {Sato}; {Nakagawa}}{2019}
+{{Ota}, K.; {Sato}, T.; {Nakagawa}, H. Quantification of spatial lag effect on
+  sediment transport around a hydraulic structure using eulerian–lagrangian
+  model.
+\textbf{Advances in Water Resources}, v.~129, p. 281--296, 2019.}
+
+\bibitem[{Pfannkuche} e {Schmidt} 2003]{pfannkuche2003}
+\abntrefinfo{{Pfannkuche} e {Schmidt}}{{Pfannkuche}; {Schmidt}}{2003}
+{{Pfannkuche}, J.; {Schmidt}, A. Determination of suspended particulate matter
+  concentration from turbidity measurements: particle size effects and
+  calibration procedures.
+\textbf{Hydrological Processes}, v.~17, n.~10, p. 1951--1963, 2003.
+\href{ https://doi.org/10.1002/hyp.1220}{ https://doi.org/10.1002/hyp.1220}.}
+
+\bibitem[{Piccioli} \textit{et al.} 2020]{piccioli2020}
+\abntrefinfo{{Piccioli} \textit{et al.}}{{Piccioli} \textit{et al.}}{2020}
+{{Piccioli}, M.; {Aanesen}, S.~V.; {Zhao}, H.; {Dudek}, M. Gas flotation of
+  petroleum produced water: A review on status, fundamental aspects, and
+  perspectives.
+\textbf{Energy Fuels}, v.~34, p. 15579--15592, 2020.}
+
+\bibitem[{Rubio}, {Souza} e {Smith} 2002]{rubio2002}
+\abntrefinfo{{Rubio}, {Souza} e {Smith}}{{Rubio}; {Souza}; {Smith}}{2002}
+{{Rubio}, J.; {Souza}, M.~L.; {Smith}, R.~W. Overview of flotation as a
+  wastewater treatment technique.
+\textbf{Minerals Engineering}, v.~15, n.~3, p. 139--155, 2002.}
+
+\bibitem[{Sarhan}, {Naser} e {Brooks} 2016]{sarhan2016}
+\abntrefinfo{{Sarhan}, {Naser} e {Brooks}}{{Sarhan}; {Naser}; {Brooks}}{2016}
+{{Sarhan}, A.~R.; {Naser}, J.; {Brooks}, G. Cfd simulation on influence of
+  suspended solid particles on bubbles' coalescence rate in flotation cell.
+\textbf{International Journal of Mineral Processing}, v.~146, p. 54--64, 2016.}
+
+\bibitem[{Saththasivam}, {Loganathan} e {Sarp} 2016]{saththasivam2016}
+\abntrefinfo{{Saththasivam}, {Loganathan} e {Sarp}}{{Saththasivam};
+  {Loganathan}; {Sarp}}{2016}
+{{Saththasivam}, J.; {Loganathan}, K.; {Sarp}, S. An overview of oil–water
+  separation using gas flotation systems.
+\textbf{Energy Fuels}, v.~144, p. 671--680, 2016.}
+
+\bibitem[{Shao} \textit{et al.} 2014]{shao2014}
+\abntrefinfo{{Shao} \textit{et al.}}{{Shao} \textit{et al.}}{2014}
+{{Shao}, P.; {Zhang}, T.; {Zhang}, Z.; {Liu}, Y. Numerical simulation on
+  gas-liquid flow in mechanical-gas injection coupled stirred system.
+\textbf{ISIJ International}, v.~54, n.~7, p. 1507--1516, 2014.}
+
+\bibitem[{Song} \textit{et al.} 2023]{song2023}
+\abntrefinfo{{Song} \textit{et al.}}{{Song} \textit{et al.}}{2023}
+{{Song}, S.; {Liu}, X.; {Li}, C.; {Li}, Z.; {Zhang}, S.; {Wu}, W.; {Shi}, B.;
+  {Kang}, Q.; {Wu}, H.; {Gong}, J. Dynamic simulator for three-phase gravity
+  separators in oil production facilities.
+\textbf{ACS Omega}, v.~8, n.~6, p. 6078–6089, 2023.}
+
+\bibitem[{Tian} \textit{et al.} 2018]{tian2018}
+\abntrefinfo{{Tian} \textit{et al.}}{{Tian} \textit{et al.}}{2018}
+{{Tian}, Y.; {Azhin}, M.; {Luan}, X.; {Liu}, F. Three-phases dynamic modelling
+  of column flotation process.
+\textbf{SPE Production and Operations Symposium}, v.~51, n.~21, p. 99--104,
+  2018.}
+
+\bibitem[{Tomiyama} \textit{et al.} 2002]{tomiyama2002}
+\abntrefinfo{{Tomiyama} \textit{et al.}}{{Tomiyama} \textit{et al.}}{2002}
+{{Tomiyama}, A.; {Tamai}, H.; {Zun}, I.; {Hosokawa}, S. Transverse migration of
+  single bubbles in simple shear flows.
+\textbf{Chemical Engineering Science}, v.~57, n.~11, p. 1849--1858, 2002.}
+
+\bibitem[{Vadlakonda} e {Mangadoddy} 2017]{Vadlakonda2017}
+\abntrefinfo{{Vadlakonda} e {Mangadoddy}}{{Vadlakonda}; {Mangadoddy}}{2017}
+{{Vadlakonda}, B.; {Mangadoddy}, N. Hydrodynamic study of two phase flow of
+  column flotation using electrical resistance tomography and pressure probe
+  techniques.
+\textbf{Separation and Purification Technology}, v.~184, p. 168--87, 2017.}
+
+\bibitem[{Viana Junior}, {Antunes} e {Pereira Júnior} 2023]{viana2023}
+\abntrefinfo{{Viana Junior}, {Antunes} e {Pereira Júnior}}{{Viana Junior};
+  {Antunes}; {Pereira Júnior}}{2023}
+{{Viana Junior}, A.~M.; {Antunes}, P. A. S.~B.; {Pereira Júnior}, A. A.~M.
+  Principais métodos de tratamento da água produzida em unidades marítimas
+  de produção de petróleo.
+\textbf{Latin America of Journal of Energy Research}, v.~10, n.~1, 2023.}
+
+\bibitem[{Wang} \textit{et al.} 2018]{wang2018}
+\abntrefinfo{{Wang} \textit{et al.}}{{Wang} \textit{et al.}}{2018}
+{{Wang}, G.; {Ge}, L.; {Mitra}, S.; {Evans}, G.~M.; {Joshi}, J.~B.; {Chen}, S.
+  A review of cfd modelling studies on the flotation process.
+\textbf{Minerals Engineering}, v.~127, p. 153--177, 2018.}
+
+\bibitem[{Wang} \textit{et al.} 2021]{wang2021}
+\abntrefinfo{{Wang} \textit{et al.}}{{Wang} \textit{et al.}}{2021}
+{{Wang}, H.; {Yan}, X.; {Li}, D.; {Zhou}, R.; {Wang}, L.; {Zhang}, H.; {Liu},
+  Q. Recent advances in computational fluid dynamics simulation of flotation: a
+  review.
+\textbf{Asia-Pacific Journal of Chemical Engeneering}, v.~16, n.~5, p. 1--29,
+  2021.}
+
+\bibitem[{Wang} \textit{et al.} 2010]{wang2010}
+\abntrefinfo{{Wang} \textit{et al.}}{{Wang} \textit{et al.}}{2010}
+{{Wang}, L.~K.; {Shammas}, N.; {Selke}, W.~A.; {Aulenbach}, D.~B.
+  \textbf{Flotation Technology: Handbook of Environmental Engineering}. [S.l.]:
+  Humana, 2010. v.~12.}
+
+\bibitem[{Wass} e {Leeks} 1999]{wass1999}
+\abntrefinfo{{Wass} e {Leeks}}{{Wass}; {Leeks}}{1999}
+{{Wass}, P.~D.; {Leeks}, G. J.~L. Suspended sediment fluxes in the humber
+  catchment, uk.
+\textbf{Hydrological Processes}, v.~13, n.~7, p. 935--953, 1999.
+\href{ https://doi.org/10.1002/(sici)1099-1085(199905)13}{
+  https://doi.org/10.1002/(sici)1099-1085(199905)13}.}
+
+\bibitem[{Willias} \textit{et al.} 1990]{willias1990}
+\abntrefinfo{{Willias} \textit{et al.}}{{Willias} \textit{et al.}}{1990}
+{{Willias}, R.~A.; {Xie}, C.~G.; {Bragg}, R.; {Amarasinghe}, W. P.~K.
+  Experimental techniques for monitoring sedimentation in optically opaque
+  suspensions.
+\textbf{Colloids and Surfaces}, v.~43, n.~1, p. 1--32, 1990.
+\href{https://doi.org/10.1016/0166-6622(90)80001-K}{https://doi.org/10.1016/0166-6622(90)80001-K}.}
+
+\bibitem[{Xia}, {Peng} e {Wolfe} 2006]{xia2006}
+\abntrefinfo{{Xia}, {Peng} e {Wolfe}}{{Xia}; {Peng}; {Wolfe}}{2006}
+{{Xia}, Y.~K.; {Peng}, F.~F.; {Wolfe}, E. Cfd simulation of alleviation of
+  fluid back mixing by baffles in bubble column.
+\textbf{Minerals Engineering}, v.~19, n.~9, p. 925--937, 2006.}
+
+\bibitem[{Xu} e {Dubljevic} 2017]{xu2017}
+\abntrefinfo{{Xu} e {Dubljevic}}{{Xu}; {Dubljevic}}{2017}
+{{Xu}, Q.; {Dubljevic}, S. Linear model predictive control for
+  transport-reaction processes.
+\textbf{AlCh}, v.~63, n.~7, p. 2644--2659, 2017.}
+
+\bibitem[{Yan} \textit{et al.} 2021]{yan2021}
+\abntrefinfo{{Yan} \textit{et al.}}{{Yan} \textit{et al.}}{2021}
+{{Yan}, X.; {Yao}, Y.; {Meng}, S.; {Zhao}, S.; {Wang}, L.; {Zhang}, H.; {Cao},
+  Y. Comprehensive particle image velocimetry measurement and numerical model
+  validations onthe gas–liquid flow field in a lab-scale cyclonicflotation
+  column.
+\textbf{Chemical Engineering Research and Design}, v.~174, p. 1--10, 2021.}
+
+\bibitem[{Yang} \textit{et al.} 2020]{yang2020}
+\abntrefinfo{{Yang} \textit{et al.}}{{Yang} \textit{et al.}}{2020}
+{{Yang}, W.; {Luo}, Z.; {Zhao}, N.; {Zou}, Z. Numerical analysis of effect of
+  initial bubble size on captured bubble distribution in steel continuous
+  casting using euler-lagrange approach considering bubble coalescence and
+  breakup.
+\textbf{Metals}, v.~10, p.~1160, 2020.}
+
+\bibitem[{Zhang} \textit{et al.} 2023]{zhang2023}
+\abntrefinfo{{Zhang} \textit{et al.}}{{Zhang} \textit{et al.}}{2023}
+{{Zhang}, Y.; {Hou}, S.; {Song}, H.; {Qin}, G.; {Li}, P.; {Zhang}, K.; {Li},
+  T.; {Han}, L.; {Liu}, W.; {Ji}, S. A green and facile one-step hydration
+  method based on zif-8-pda to prepare melamine composite sponges with
+  excellent hydrophobicity for oil-water separation.
+\textbf{Journal of Hazardous Materials}, v.~451, p. 131064, 2023.}
+
+\bibitem[{Ziegler} 2002]{ziegler2002}
+\abntrefinfo{{Ziegler}}{{Ziegler}}{2002}
+{{Ziegler}, A.~C. Issues related to use of turbidity measurements as a
+  surrogate for suspended sediment.
+\textbf{Turbidity and Other Sediment Surrogates Workshop}, v.~1, p. 16--18,
+  2002.}
+
+\end{thebibliography}

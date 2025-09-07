@@ -1,0 +1,71 @@
+This is BibTeX, Version 0.99d
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+Reallocating 'name_of_file' (item size: 1) to 12 items.
+The style file: abntex2-alf.bst
+Reallocating 'name_of_file' (item size: 1) to 16 items.
+Reallocating 'name_of_file' (item size: 1) to 17 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 6000 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'wiz_functions' (item size: 4) to 9000 items.
+Reallocating 'field_info' (item size: 4) to 10796 items.
+Database file #1: abntex2-options.bib
+Database file #2: text/referencias.bib
+Warning--I didn't find a database entry for "m�ndrea2017"
+Reallocating 'singl_function' (item size: 4) to 100 items.
+Reallocating 'glb_str_end' (item size: 4) to 20 items.
+Reallocating 'glb_str_ptr' (item size: 4) to 20 items.
+Reallocating 'global_strs' (item size: 1) to 4000000 items.
++---------------------------------------------------------+
+| Estilo bibliográfico abntex2-alf.bst versão v-1.9.7           |
+| Em caso de dúvidas ou problemas com este estilo procure |
+| http://www.abntex.net.br/                               |
++---------------------------------------------------------+
+You've used 83 entries,
+            6714 wiz_defined-function locations,
+            1673 strings with 26685 characters,
+and the built_in function-call counts, 79028 in all, are:
+= -- 5508
+> -- 3632
+< -- 232
++ -- 1480
+- -- 1036
+* -- 6349
+:= -- 9950
+add.period$ -- 264
+call.type$ -- 84
+change.case$ -- 1171
+chr.to.int$ -- 293
+cite$ -- 77
+duplicate$ -- 3860
+empty$ -- 4923
+format.name$ -- 5312
+if$ -- 18339
+int.to.chr$ -- 7
+int.to.str$ -- 1
+missing$ -- 1615
+newline$ -- 405
+num.names$ -- 385
+pop$ -- 1997
+preamble$ -- 1
+purify$ -- 376
+quote$ -- 0
+skip$ -- 4376
+stack$ -- 1
+substring$ -- 3100
+swap$ -- 2214
+text.length$ -- 160
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 0
+while$ -- 604
+width$ -- 0
+write$ -- 1276
+(There was 1 warning)
